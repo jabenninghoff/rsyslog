@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.0](https://github.com/jabenninghoff/rsyslog/compare/v1.2.8...v1.3.0) (2026-12-04)
+
+
+### Features
+
+* upgrade alpine to 3.25.0 ([c409b13](https://github.com/jabenninghoff/rsyslog/commit/c409b1306cc461fd8e507988cbc1b8d0da83c0b3))
+
 ## [1.2.8](https://github.com/jabenninghoff/rsyslog/compare/v1.2.7...v1.2.8) (2026-12-03)
 
 
