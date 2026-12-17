@@ -1,7 +1,7 @@
 alpine-baselayout 3.8.0-r0
 alpine-baselayout-data 3.8.0-r0
 alpine-keys 2.6-r0
-alpine-release 3.25.0-r0
+alpine-release 3.25.1-r0
 apk-tools 3.0.12-r0
 busybox 1.38.0-r9
 busybox-binsh 1.38.0-r9
