@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.2](https://github.com/jabenninghoff/rsyslog/compare/v1.3.1...v1.3.2) (2026-12-19)
+
+
+### Bug Fixes
+
+* update alpine packages ([98be847](https://github.com/jabenninghoff/rsyslog/commit/98be847b9ac5187622fc4340581ead9b6708d7f4))
+* update alpine packages ([0281e9e](https://github.com/jabenninghoff/rsyslog/commit/0281e9e22ee3ab12c3c6c4abb316c7b58855390f))
+
 ## [1.3.1](https://github.com/jabenninghoff/rsyslog/compare/v1.3.0...v1.3.1) (2026-12-17)
 
 
