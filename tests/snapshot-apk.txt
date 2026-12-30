@@ -13,8 +13,8 @@ libestr 0.1.11-r4
 libfastjson 1.2304.0-r4
 libssl3 3.5.10-r0
 libuuid 2.42.4-r3
-musl 1.2.6-r7
-musl-utils 1.2.6-r7
+musl 1.2.6-r9
+musl-utils 1.2.6-r9
 rsyslog 8.2610.0-r1
 rsyslog-openssl 8.2610.0-r1
 rsyslog-zstd 8.2610.0-r1
